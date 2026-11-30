@@ -1,0 +1,39 @@
+{
+  "name": "priceboli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "PriceBoli: Verified Voice Price Lock for Everyday Shopping",
+  "scripts": {
+    "dev": "pnpm --parallel --filter @priceboli/web --filter @priceboli/server dev",
+    "dev:web": "pnpm --filter @priceboli/web dev",
+    "build": "pnpm -r build",
+    "test": "pnpm -r test",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "typecheck": "pnpm -r typecheck",
+    "prepare": "husky"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.15.0",
+    "@playwright/test": "^1.49.0",
+    "eslint": "^9.15.0",
+    "eslint-plugin-react-hooks": "^5.0.0",
+    "eslint-plugin-react-refresh": "^0.4.14",
+    "globals": "^15.12.0",
+    "husky": "^9.1.7",
+    "lint-staged": "^15.2.10",
+    "prettier": "^3.4.1",
+    "typescript": "^5.7.2",
+    "typescript-eslint": "^8.15.0",
+    "vitest": "^2.1.6"
+  },
+  "lint-staged": {
+    "*.{ts,tsx,js,jsx,json,css,md}": "prettier --write",
+    "*.{ts,tsx}": "eslint --fix"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

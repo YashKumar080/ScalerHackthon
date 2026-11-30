@@ -1,0 +1,20 @@
+{
+  "city": "Bengaluru",
+  "asOf": "2026-11-30",
+  "note": "Illustrative sample market bands for hackathon demonstration",
+  "items": {
+    "tomato": { "unit": "kg", "p10": 25, "p50": 36, "p90": 50 },
+    "onion": { "unit": "kg", "p10": 28, "p50": 38, "p90": 55 },
+    "potato": { "unit": "kg", "p10": 28, "p50": 35, "p90": 48 },
+    "coriander": { "unit": "bunch", "p10": 5, "p50": 10, "p90": 15 },
+    "lemon": { "unit": "piece", "p10": 3, "p50": 5, "p90": 8 },
+    "banana": { "unit": "kg", "p10": 55, "p50": 75, "p90": 100 },
+    "coconut": { "unit": "piece", "p10": 28, "p50": 38, "p90": 50 },
+    "green_chilli": { "unit": "kg", "p10": 60, "p50": 90, "p90": 130 },
+    "carrot": { "unit": "kg", "p10": 40, "p50": 55, "p90": 80 },
+    "okra": { "unit": "kg", "p10": 32, "p50": 45, "p90": 65 },
+    "cauliflower": { "unit": "piece", "p10": 20, "p50": 32, "p90": 50 },
+    "paneer": { "unit": "kg", "p10": 360, "p50": 440, "p90": 520 },
+    "rice": { "unit": "kg", "p10": 48, "p50": 62, "p90": 85 }
+  }
+}

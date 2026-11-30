@@ -1,0 +1,5 @@
+{
+  "buildCommand": "pnpm --filter @priceboli/web build",
+  "outputDirectory": "apps/web/dist",
+  "framework": "vite"
+}

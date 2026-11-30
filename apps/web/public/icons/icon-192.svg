@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" fill="none">
+  <rect width="192" height="192" rx="44" fill="#FFF8EC"/>
+  <circle cx="96" cy="96" r="66" fill="#F5A623" stroke="#0B7A4B" stroke-width="10"/>
+  <circle cx="96" cy="96" r="52" stroke="#FFF8EC" stroke-width="3" stroke-dasharray="6 6"/>
+  <text x="96" y="118" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="72" fill="#075A37">₹</text>
+</svg>

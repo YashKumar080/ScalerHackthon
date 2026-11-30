@@ -1,0 +1,23 @@
+{
+  "appName": "PriceBoli",
+  "tagline": "Say it. Hear it. Lock it.",
+  "mic_hint": "Hold & say the seller's price",
+  "readback": "Is this right?",
+  "yes": "Yes, correct",
+  "no": "No, wrong",
+  "locked": "Price locked",
+  "noisy": "A bit noisy. Move closer.",
+  "mismatch": "₹{{n}} more than locked",
+  "privacy": "We don't save your voice",
+  "nav": {
+    "bazaar": "Bazaar",
+    "list": "List",
+    "bill": "Bill",
+    "diary": "Diary"
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark"
+  },
+  "phase0_ready": "Scaffold ready — parser & Lock Loop next."
+}

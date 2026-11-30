@@ -1,0 +1,559 @@
+[
+  {
+    "id": 1,
+    "category": "quote_hi",
+    "utterance": "tamatar ek kilo chalis rupaye",
+    "must": true,
+    "expect": {
+      "intent": "PRICE_QUOTE",
+      "item": "tomato",
+      "qty": { "value": 1, "unit": "kg" },
+      "price": { "rupees": 40, "basis": "TOTAL_FOR_QTY" },
+      "derivedUnitPrice": 40,
+      "confusable": [40, 14]
+    }
+  },
+  {
+    "id": 2,
+    "category": "quote_hi",
+    "utterance": "tamatar chalis rupaye kilo",
+    "must": true,
+    "expect": {
+      "intent": "PRICE_QUOTE",
+      "item": "tomato",
+      "qty": null,
+      "price": { "rupees": 40, "basis": "PER_UNIT" },
+      "derivedUnitPrice": 40,
+      "confusable": [40, 14]
+    }
+  },
+  {
+    "id": 3,
+    "category": "quote_hi",
+    "utterance": "pyaaz dedh kilo sattar",
+    "must": true,
+    "expect": {
+      "intent": "PRICE_QUOTE",
+      "item": "onion",
+      "qty": { "value": 1.5, "unit": "kg" },
+      "price": { "rupees": 70, "basis": "TOTAL_FOR_QTY" },
+      "derivedUnitPrice": 46.67,
+      "confusable": [70, 17]
+    }
+  },
+  {
+    "id": 4,
+    "category": "quote_hi",
+    "utterance": "aadha kilo aloo tees rupaye",
+    "must": true,
+    "expect": {
+      "intent": "PRICE_QUOTE",
+      "item": "potato",
+      "qty": { "value": 0.5, "unit": "kg" },
+      "price": { "rupees": 30, "basis": "TOTAL_FOR_QTY" },
+      "derivedUnitPrice": 60,
+      "confusable": [30, 13]
+    }
+  },
+  {
+    "id": 5,
+    "category": "quote_hi",
+    "utterance": "dhaniya ek gaddi das rupaye",
+    "must": true,
+    "expect": {
+      "intent": "PRICE_QUOTE",
+      "item": "coriander",
+      "qty": { "value": 1, "unit": "bunch" },
+      "price": { "rupees": 10, "basis": "TOTAL_FOR_QTY" },
+      "derivedUnitPrice": 10
+    }
+  },
+  {
+    "id": 6,
+    "category": "quote_hi",
+    "utterance": "nimbu paanch ka",
+    "must": true,
+    "expect": {
+      "intent": "PRICE_QUOTE",
+      "item": "lemon",
+      "qty": null,
+      "price": { "rupees": 5, "basis": "PER_UNIT" },
+      "derivedUnitPrice": 5
+    }
+  },
+  {
+    "id": 7,
+    "category": "quote_hi",
+    "utterance": "kele ek darjan saath rupaye",
+    "must": true,
+    "expect": {
+      "intent": "PRICE_QUOTE",
+      "item": "banana",
+      "qty": { "value": 1, "unit": "dozen" },
+      "price": { "rupees": 60, "basis": "TOTAL_FOR_QTY" },
+      "derivedUnitPrice": 60,
+      "confusable": [60, 16]
+    }
+  },
+  {
+    "id": 8,
+    "category": "quote_hi",
+    "utterance": "chicken dhai sau kilo",
+    "must": true,
+    "expect": {
+      "intent": "PRICE_QUOTE",
+      "item": "chicken",
+      "qty": null,
+      "price": { "rupees": 250, "basis": "PER_UNIT" },
+      "derivedUnitPrice": 250
+    }
+  },
+  {
+    "id": 9,
+    "category": "quote_hi",
+    "utterance": "sawa kilo bhindi pachaas",
+    "must": true,
+    "expect": {
+      "intent": "PRICE_QUOTE",
+      "item": "okra",
+      "qty": { "value": 1.25, "unit": "kg" },
+      "price": { "rupees": 50, "basis": "TOTAL_FOR_QTY" },
+      "derivedUnitPrice": 40,
+      "confusable": [50, 15]
+    }
+  },
+  {
+    "id": 10,
+    "category": "quote_hi",
+    "utterance": "paav bhar mirchi das rupaye",
+    "must": true,
+    "expect": {
+      "intent": "PRICE_QUOTE",
+      "item": "green_chilli",
+      "qty": { "value": 250, "unit": "g" },
+      "price": { "rupees": 10, "basis": "TOTAL_FOR_QTY" },
+      "derivedUnitPrice": 40
+    }
+  },
+  {
+    "id": 11,
+    "category": "quote_hi",
+    "utterance": "dhai kilo gajar, paintalis",
+    "must": false,
+    "expect": {
+      "intent": "PRICE_QUOTE",
+      "item": "carrot",
+      "qty": { "value": 2.5, "unit": "kg" },
+      "price": { "rupees": 45, "basis": "TOTAL_FOR_QTY" },
+      "derivedUnitPrice": 18
+    }
+  },
+  {
+    "id": 12,
+    "category": "quote_hi",
+    "utterance": "paune do kilo aloo, pachaas",
+    "must": false,
+    "expect": {
+      "intent": "PRICE_QUOTE",
+      "item": "potato",
+      "qty": { "value": 1.75, "unit": "kg" },
+      "price": { "rupees": 50, "basis": "TOTAL_FOR_QTY" },
+      "derivedUnitPrice": 28.57,
+      "confusable": [50, 15]
+    }
+  },
+  {
+    "id": 13,
+    "category": "quote_hi",
+    "utterance": "do sau pachaas ka paneer aadha kilo",
+    "must": false,
+    "expect": {
+      "intent": "PRICE_QUOTE",
+      "item": "paneer",
+      "qty": { "value": 0.5, "unit": "kg" },
+      "price": { "rupees": 250, "basis": "TOTAL_FOR_QTY" },
+      "derivedUnitPrice": 500
+    }
+  },
+  {
+    "id": 14,
+    "category": "quote_kn",
+    "utterance": "tomato ondu kilo nalavattu rupayi",
+    "must": true,
+    "expect": {
+      "intent": "PRICE_QUOTE",
+      "item": "tomato",
+      "qty": { "value": 1, "unit": "kg" },
+      "price": { "rupees": 40, "basis": "TOTAL_FOR_QTY" },
+      "derivedUnitPrice": 40,
+      "confusable": [40, 14]
+    }
+  },
+  {
+    "id": 15,
+    "category": "quote_kn",
+    "utterance": "eerulli eradu kilo eppattu rupayi",
+    "must": true,
+    "expect": {
+      "intent": "PRICE_QUOTE",
+      "item": "onion",
+      "qty": { "value": 2, "unit": "kg" },
+      "price": { "rupees": 70, "basis": "TOTAL_FOR_QTY" },
+      "derivedUnitPrice": 35,
+      "confusable": [70, 20]
+    }
+  },
+  {
+    "id": 16,
+    "category": "quote_kn",
+    "utterance": "kothambari ondu kattu hattu rupayi",
+    "must": true,
+    "expect": {
+      "intent": "PRICE_QUOTE",
+      "item": "coriander",
+      "qty": { "value": 1, "unit": "bunch" },
+      "price": { "rupees": 10, "basis": "TOTAL_FOR_QTY" },
+      "derivedUnitPrice": 10
+    }
+  },
+  {
+    "id": 17,
+    "category": "quote_kn",
+    "utterance": "thengina kai muvattu aidu rupayi",
+    "must": false,
+    "expect": {
+      "intent": "PRICE_QUOTE",
+      "item": "coconut",
+      "qty": null,
+      "price": { "rupees": 35, "basis": "ASSUMED_PER_UNIT" },
+      "derivedUnitPrice": 35
+    }
+  },
+  {
+    "id": 18,
+    "category": "quote_kn_script",
+    "utterance": "ಟೊಮೇಟೊ ಒಂದು ಕೆಜಿ ನಲವತ್ತು ರೂಪಾಯಿ",
+    "must": true,
+    "expect": {
+      "intent": "PRICE_QUOTE",
+      "item": "tomato",
+      "qty": { "value": 1, "unit": "kg" },
+      "price": { "rupees": 40, "basis": "TOTAL_FOR_QTY" },
+      "derivedUnitPrice": 40,
+      "confusable": [40, 14]
+    }
+  },
+  {
+    "id": 19,
+    "category": "quote_hi_script",
+    "utterance": "टमाटर एक किलो चालीस रुपये",
+    "must": true,
+    "expect": {
+      "intent": "PRICE_QUOTE",
+      "item": "tomato",
+      "qty": { "value": 1, "unit": "kg" },
+      "price": { "rupees": 40, "basis": "TOTAL_FOR_QTY" },
+      "derivedUnitPrice": 40,
+      "confusable": [40, 14]
+    }
+  },
+  {
+    "id": 20,
+    "category": "quote_en",
+    "utterance": "coconut thirty five rupees each",
+    "must": true,
+    "expect": {
+      "intent": "PRICE_QUOTE",
+      "item": "coconut",
+      "qty": null,
+      "price": { "rupees": 35, "basis": "PER_UNIT" },
+      "derivedUnitPrice": 35
+    }
+  },
+  {
+    "id": 21,
+    "category": "quote_en",
+    "utterance": "two kilo rice one twenty",
+    "must": true,
+    "expect": {
+      "intent": "PRICE_QUOTE",
+      "item": "rice",
+      "qty": { "value": 2, "unit": "kg" },
+      "price": { "rupees": 120, "basis": "TOTAL_FOR_QTY" },
+      "derivedUnitPrice": 60
+    }
+  },
+  {
+    "id": 22,
+    "category": "quote_en",
+    "utterance": "one dozen bananas sixty rupees",
+    "must": true,
+    "expect": {
+      "intent": "PRICE_QUOTE",
+      "item": "banana",
+      "qty": { "value": 1, "unit": "dozen" },
+      "price": { "rupees": 60, "basis": "TOTAL_FOR_QTY" },
+      "derivedUnitPrice": 60,
+      "confusable": [60, 16]
+    }
+  },
+  {
+    "id": 23,
+    "category": "quote_en",
+    "utterance": "milk half litre twenty seven",
+    "must": false,
+    "expect": {
+      "intent": "PRICE_QUOTE",
+      "item": "milk",
+      "qty": { "value": 0.5, "unit": "l" },
+      "price": { "rupees": 27, "basis": "TOTAL_FOR_QTY" },
+      "derivedUnitPrice": 54
+    }
+  },
+  {
+    "id": 24,
+    "category": "ambiguity",
+    "utterance": "tamatar chalis",
+    "must": true,
+    "expect": {
+      "intent": "PRICE_QUOTE",
+      "item": "tomato",
+      "qty": null,
+      "price": { "rupees": 40, "basis": "ASSUMED_PER_UNIT" },
+      "derivedUnitPrice": 40,
+      "confusable": [40, 14]
+    }
+  },
+  {
+    "id": 25,
+    "category": "ambiguity",
+    "utterance": "kele pachaas",
+    "must": true,
+    "expect": {
+      "intent": "PRICE_QUOTE",
+      "item": "banana",
+      "qty": null,
+      "price": { "rupees": 50, "basis": "ASSUMED_PER_UNIT" },
+      "ambiguityIncludes": "PRICE_BASIS"
+    }
+  },
+  {
+    "id": 26,
+    "category": "ambiguity",
+    "utterance": "pyaaz sau rupaye kilo",
+    "must": true,
+    "expect": {
+      "intent": "PRICE_QUOTE",
+      "item": "onion",
+      "qty": null,
+      "price": { "rupees": 100, "basis": "PER_UNIT" },
+      "derivedUnitPrice": 100
+    }
+  },
+  {
+    "id": 27,
+    "category": "ambiguity",
+    "utterance": "aloo pandrah rupaye kilo",
+    "must": true,
+    "expect": {
+      "intent": "PRICE_QUOTE",
+      "item": "potato",
+      "qty": null,
+      "price": { "rupees": 15, "basis": "PER_UNIT" },
+      "derivedUnitPrice": 15,
+      "confusable": [15, 50]
+    }
+  },
+  {
+    "id": 28,
+    "category": "paise",
+    "utterance": "mirchi saade barah rupaye",
+    "must": false,
+    "expect": {
+      "intent": "PRICE_QUOTE",
+      "item": "green_chilli",
+      "price": { "rupees": 12.5, "paise": 1250, "basis": "ASSUMED_PER_UNIT" }
+    }
+  },
+  {
+    "id": 29,
+    "category": "quote_hi",
+    "utterance": "gobhi ek piece tees",
+    "must": false,
+    "expect": {
+      "intent": "PRICE_QUOTE",
+      "item": "cauliflower",
+      "qty": { "value": 1, "unit": "piece" },
+      "price": { "rupees": 30, "basis": "TOTAL_FOR_QTY" },
+      "derivedUnitPrice": 30
+    }
+  },
+  {
+    "id": 31,
+    "category": "intent",
+    "utterance": "haan sahi hai",
+    "must": true,
+    "context": { "expectedState": "awaitingConfirm" },
+    "expect": { "intent": "CONFIRM_YES" }
+  },
+  {
+    "id": 32,
+    "category": "intent",
+    "utterance": "houdu sari",
+    "must": true,
+    "context": { "expectedState": "awaitingConfirm" },
+    "expect": { "intent": "CONFIRM_YES" }
+  },
+  {
+    "id": 33,
+    "category": "intent",
+    "utterance": "yes correct",
+    "must": true,
+    "context": { "expectedState": "awaitingConfirm" },
+    "expect": { "intent": "CONFIRM_YES" }
+  },
+  {
+    "id": 34,
+    "category": "intent",
+    "utterance": "nahi galat",
+    "must": true,
+    "context": { "expectedState": "awaitingConfirm" },
+    "expect": { "intent": "CONFIRM_NO" }
+  },
+  {
+    "id": 35,
+    "category": "intent",
+    "utterance": "illa tappu",
+    "must": true,
+    "context": { "expectedState": "awaitingConfirm" },
+    "expect": { "intent": "CONFIRM_NO" }
+  },
+  {
+    "id": 36,
+    "category": "intent",
+    "utterance": "nahi nahi, pachaas nahi, pandrah",
+    "must": true,
+    "context": { "expectedState": "awaitingConfirm", "pendingPricePaise": 5000 },
+    "expect": {
+      "intent": "CORRECTION",
+      "price": { "rupees": 15 },
+      "confusable": [15, 50]
+    }
+  },
+  {
+    "id": 37,
+    "category": "intent",
+    "utterance": "nahi, paintalis",
+    "must": true,
+    "context": { "expectedState": "awaitingConfirm", "pendingPricePaise": 4000 },
+    "expect": {
+      "intent": "CORRECTION",
+      "price": { "rupees": 45 }
+    }
+  },
+  {
+    "id": 38,
+    "category": "intent",
+    "utterance": "tees mein de do",
+    "must": true,
+    "context": { "expectedState": "pendingQuote", "pendingPricePaise": 4000 },
+    "expect": {
+      "intent": "COUNTER_OFFER",
+      "price": { "rupees": 30 }
+    }
+  },
+  {
+    "id": 39,
+    "category": "intent",
+    "utterance": "thoda kam karo",
+    "must": false,
+    "context": { "expectedState": "pendingQuote", "pendingPricePaise": 4000 },
+    "expect": {
+      "intent": "COUNTER_OFFER",
+      "ambiguityIncludes": "PRICE_VALUE"
+    }
+  },
+  {
+    "id": 40,
+    "category": "intent",
+    "utterance": "chalo theek hai tees",
+    "must": true,
+    "context": { "expectedState": "awaitingConfirm", "pendingPricePaise": 3000 },
+    "expect": {
+      "intent": "CONFIRM_YES",
+      "price": { "rupees": 30 }
+    }
+  },
+  {
+    "id": 41,
+    "category": "intent",
+    "utterance": "bhaiya kaise ho",
+    "must": true,
+    "context": { "expectedState": "idle" },
+    "expect": { "intent": "NO_INTENT" }
+  },
+  {
+    "id": 42,
+    "category": "intent",
+    "utterance": "uh um haan haan",
+    "must": false,
+    "context": { "expectedState": "awaitingConfirm" },
+    "expect": { "intent": "CONFIRM_YES" }
+  },
+  {
+    "id": 43,
+    "category": "intent",
+    "utterance": "haan... nahi nahi",
+    "must": true,
+    "context": { "expectedState": "awaitingConfirm" },
+    "expect": { "intent": "CONFIRM_NO" }
+  },
+  {
+    "id": 45,
+    "category": "asr_fuzzy",
+    "utterance": "tamatar ek kilo chaalis rupye",
+    "must": true,
+    "expect": {
+      "intent": "PRICE_QUOTE",
+      "item": "tomato",
+      "qty": { "value": 1, "unit": "kg" },
+      "price": { "rupees": 40 }
+    }
+  },
+  {
+    "id": 46,
+    "category": "asr_fuzzy",
+    "utterance": "pyaz dedh kilo satar",
+    "must": true,
+    "expect": {
+      "intent": "PRICE_QUOTE",
+      "item": "onion",
+      "qty": { "value": 1.5, "unit": "kg" },
+      "price": { "rupees": 70 },
+      "confusable": [70, 17]
+    }
+  },
+  {
+    "id": 47,
+    "category": "asr_fuzzy",
+    "utterance": "nimbu 5 ka",
+    "must": true,
+    "expect": {
+      "intent": "PRICE_QUOTE",
+      "item": "lemon",
+      "price": { "rupees": 5, "basis": "PER_UNIT" }
+    }
+  },
+  {
+    "id": 48,
+    "category": "asr_fuzzy",
+    "utterance": "kothimbir ondu kattu 10",
+    "must": true,
+    "expect": {
+      "intent": "PRICE_QUOTE",
+      "item": "coriander",
+      "qty": { "value": 1, "unit": "bunch" },
+      "price": { "rupees": 10 }
+    }
+  }
+]
