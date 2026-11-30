@@ -1,4 +1,5 @@
 {
+  "installCommand": "pnpm install --dangerously-allow-all-builds",
   "buildCommand": "pnpm --filter @priceboli/web build",
   "outputDirectory": "apps/web/dist",
   "framework": "vite"
