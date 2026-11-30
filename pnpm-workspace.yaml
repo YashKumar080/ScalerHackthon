@@ -2,8 +2,3 @@ packages:
   - "apps/*"
   - "packages/*"
   - "server"
-
-dangerouslyAllowAllBuilds: true
-
-onlyBuiltDependencies:
-  - esbuild
